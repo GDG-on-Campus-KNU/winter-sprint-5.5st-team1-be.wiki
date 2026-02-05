@@ -2,16 +2,16 @@
 - 팀 소개 / 서비스 개요
 - 목표
 ---
-#### 1. Onboarding (우리 팀 규칙)
+### 1. Onboarding (우리 팀 규칙)
 - Ground Rules
   - 회의 시간
   - 소통 방식
   - 팀 운영 규칙
-- Git Strategy (브랜치 전략)
+- Git Strategy
   - 브랜치 전략
   - 커밋 & PR 규칙
 ---
-#### 2. Docs (설계 문서)
+### 2. Docs (설계 문서)
 - Requirements
   - 서비스 기획서
   - 요구사항 명세
@@ -22,7 +22,7 @@
 - ERD
   - 데이터 모델링
 ---
-#### 3. Log (기록)
+### 3. Log (기록)
 - Meeting Logs
   - 회의록
 - Troubleshooting
@@ -34,7 +34,7 @@
   - AI 활용 로그
   - 사용성 테스트 결과
 ---
-#### 4. Retrospective (회고)
+### 4. Retrospective (회고)
 - Sprint Retrospective
   - 스프린트 회고
   - 개선 사항
