@@ -22,7 +22,7 @@
 - ERD
   - 데이터 모델링
 ---
-### 3. Log (기록)
+### [3. Log (기록)](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/Log-%7C-%EA%B8%B0%EB%A1%9D)
 - Meeting Logs
   - 회의록
 - Troubleshooting
