@@ -2,7 +2,7 @@
 - 팀 소개 / 서비스 개요
 - 목표
 ---
-### 1. Onboarding (우리 팀 규칙)
+### [1. Onboarding (우리 팀 규칙)](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/Onboarding-%7C-%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - Ground Rules
   - 회의 시간
   - 소통 방식
