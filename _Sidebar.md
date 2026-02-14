@@ -34,7 +34,7 @@
   - AI 활용 로그
   - 사용성 테스트 결과
 ---
-### 4. Retrospective (회고)
+### [4. Retrospective (회고)](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/Retrospective-%7C-%ED%9A%8C%EA%B3%A0)
 - Sprint Retrospective
   - 스프린트 회고
   - 개선 사항
