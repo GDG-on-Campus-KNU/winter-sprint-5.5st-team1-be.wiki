@@ -4,7 +4,7 @@
   <summary>🗓️ week0</summary>
   
   - [2026.02.03](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-3%EC%9D%BC-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-BE)
-  - 2026.02.05
+  - [2026.02.05](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-5%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-%EC%A0%84%EC%B2%B4)
   </details>
   <details>
   <summary>🗓️ week1</summary>
