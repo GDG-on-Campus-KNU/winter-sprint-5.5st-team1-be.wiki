@@ -37,33 +37,30 @@
 
   - [🗓️ week0](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/%F0%9F%97%93%EF%B8%8F-week0)
   - [🗓️ week1](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/%F0%9F%97%93%EF%B8%8F-week1)
-  - [🗓️ week2](url)
   - [🗓️ week3](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/%F0%9F%97%93%EF%B8%8F-week3)
   </details>
   <details>
   <summary>🥺 최서연</summary>
 
-  - [2026.02.26](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-26%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-%EC%A0%84%EC%B2%B4)
   </details>
   <details>
   <summary>🥺 김진현</summary>
 
-  - [2026.02.26](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-26%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-%EC%A0%84%EC%B2%B4)
   </details>
   <details>
   <summary>🥺 진현지</summary>
 
-  - [2026.02.26](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-26%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-%EC%A0%84%EC%B2%B4)
+  - [🗓️ week1](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/%F0%9F%93%85-week1)
   </details>
   <details>
   <summary>🥺 한나영</summary>
 
-  - [2026.02.26](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-26%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-%EC%A0%84%EC%B2%B4)
+  - [🗓️ week1](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/%F0%9F%8D%A7-week1)
+  - [🗓️ week3](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/%F0%9F%8D%A7-week3)
   </details>
   <details>
   <summary>🥺 김동우</summary>
 
-  - [2026.02.26](https://github.com/GDG-on-Campus-KNU/winter-sprint-5.5st-team1-be/wiki/2%EC%9B%94-26%EC%9D%BC-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D-%7C-%EC%A0%84%EC%B2%B4)
   </details>
 - AI 활용 로그
 - 사용성 테스트 결과
